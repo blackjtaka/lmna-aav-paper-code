@@ -1,0 +1,26 @@
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Large data (deposited on GEO, not in repo)
+*.rds
+*.RDS
+*.h5
+*.h5ad
+*.h5Seurat
+*.RData
+
+# Output / figures
+*.pdf
+*.png
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
